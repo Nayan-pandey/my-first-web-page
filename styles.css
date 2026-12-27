@@ -1,0 +1,91 @@
+/* Element selectors set the foundation. */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #f2f1f6;
+  color: #25283a;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.55;
+}
+.page {
+  max-width: 760px;
+  margin: 24px auto;
+  background: #ffffff;
+  border: 1px solid #dedce8;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 28px #27204412;
+}
+.hero {
+  padding: 27px 24px 25px;
+  text-align: center;
+  color: #ffffff;
+  background: #5035e9;
+}
+.eyebrow { font-size: 11px; font-weight: bold; letter-spacing: 0.18em; }
+.hero p { margin: 3px 0; }
+h1 { margin: 3px 0; font-size: 38px; line-height: 1.2; }
+.hero-note { color: #e3ddff; font-size: 15px; }
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 36px;
+  padding: 12px;
+  background: #f0eef9;
+  border-bottom: 1px solid #dedce8;
+}
+nav a { color: #4931c8; font-weight: bold; text-decoration: none; }
+nav a:hover, nav a:focus-visible { text-decoration: underline; }
+main { padding: 22px 32px 28px; }
+section + section { margin-top: 24px; }
+h2 {
+  color: #4931c8;
+  font-size: 23px;
+  margin: 0 0 12px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid #dedce8;
+}
+.about-content { display: flex; align-items: flex-start; gap: 26px; }
+.about-content p { margin: 0; flex: 1; }
+figure { margin: 0; text-align: center; flex-shrink: 0; }
+figure img { display: block; border-radius: 8px; border: 1px solid #d5d9f3; }
+figcaption { color: #626579; font-size: 12px; margin-top: 4px; }
+.skills-list { margin: 0; padding-left: 22px; }
+.skills-list li::marker { color: #5035e9; }
+form { display: grid; gap: 6px; }
+label { font-size: 14px; font-weight: bold; }
+input, textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #aeb1c3;
+  border-radius: 5px;
+  background: #ffffff;
+  color: #25283a;
+  font: inherit;
+  font-size: 14px;
+}
+input:focus, textarea:focus { outline: 2px solid #5035e9; outline-offset: 1px; }
+textarea { resize: vertical; }
+/* The ID selector sets the scroll offset for the contact section. */
+#contact { scroll-margin-top: 12px; }
+button {
+  justify-self: start;
+  margin-top: 4px;
+  padding: 8px 25px;
+  border: 0;
+  border-radius: 5px;
+  background: #5035e9;
+  color: white;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+button:hover { background: #3924bb; }
+.form-note { margin: 0; color: #626579; font-size: 12px; }
+footer { padding: 16px; text-align: center; background: #222738; color: #ffffff; font-size: 13px; }
+@media (max-width: 600px) {
+  .page { margin: 0; border-radius: 0; }
+  main { padding: 20px; }
+  .about-content { flex-direction: column; }
+  nav { gap: 24px; }
+}
